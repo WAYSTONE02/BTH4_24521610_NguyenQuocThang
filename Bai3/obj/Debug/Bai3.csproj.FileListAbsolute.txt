@@ -1,0 +1,15 @@
+C:\Users\khanh\source\repos\BTH4\Bai3\bin\Debug\Bai3.exe.config
+C:\Users\khanh\source\repos\BTH4\Bai3\bin\Debug\Bai3.exe
+C:\Users\khanh\source\repos\BTH4\Bai3\bin\Debug\Bai3.pdb
+C:\Users\khanh\source\repos\BTH4\Bai3\bin\Debug\Interop.WMPLib.dll
+C:\Users\khanh\source\repos\BTH4\Bai3\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.csproj.AssemblyReference.cache
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Interop.WMPLib.dll
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.csproj.ResolveComReference.cache
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.Form1.resources
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.Properties.Resources.resources
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.csproj.GenerateResource.cache
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.csproj.CoreCompileInputs.cache
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.exe
+C:\Users\khanh\source\repos\BTH4\Bai3\obj\Debug\Bai3.pdb
